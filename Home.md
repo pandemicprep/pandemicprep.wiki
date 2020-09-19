@@ -1,6 +1,6 @@
-Pandemic-prep
+# Pandemic-prep
 
-User story
+## User story
 Entry page:
 See: Welcome, header, featured products (couple), categories (bottom bar, very graphic).
 Cart 
@@ -10,7 +10,7 @@ If user: same + your name, orders (history), remember things in the cart across 
 If admin: same + admin tab
 
 
-Click on category:
+## Click on category:
 Keep header, bottom bar, (search bar, cart, name if signed, orders, admin for admin user when signed in).
 List of cards with products (one column, or multi-column tbd)
 Sort by price up and down, reviews.
@@ -18,22 +18,23 @@ Pagination: how many products per page?
 Stretch goal -> product of the day.
 Stretch goal -> Filter by price, by stars (reviews)
 
-Click on product:
+## Click on product:
 Expanded card (all page). Still keep header and footer(categories)
 Have all the info (name, price, photo, description, reviews, more products from the same category like related products), add to cart
 If you are logged in: add review
 Stretch goal: add shares to facebook, etc…
 
-Click on checkout:
+## Click on checkout:
 What’s in your cart. Add quantity or delete. Click on item and go back to its page.
 
 
 Check out ->
 
-Check out:
+## Check out:
 Three columns of sort, 1. Sign it, 2. Check out as guest, 3. Summary of cart
 
-Username and password right there on the page -> Back to cart, approve purchase (new purchase button) (or item bought instantly)
+### Username and password right there on the page -> 
+Back to cart, approve purchase (new purchase button) (or item bought instantly)
 Takes you to a form to get your information. At the end of form it should offer to create account. If you select create account two password fields will appear for you to enter your password (8+ characters, at least one number, one Uppercase) Form has name, address, etc. (credit card hard coded and non editable) Each email only once in db-> Back to cart, approve purchase (with new button) (or item bought instantly)
 Shows total, taxes, shipping, back to cart button ->  right there on the page
 
@@ -41,7 +42,8 @@ After check out there should be a Thank you for your purchase, email sent (send 
 Order history: Show a list of previous orders, each order would take you to a page with the items ordered at that time. Show date, prices, etc.
 The list of all orders would show date and total price. 
 
-Admin tab -> offer a couple of options: 1. See list of users in a user page, be able to delete users. From there click on a user and see purchase history.
+##  Admin tab -> 
+offer a couple of options: 1. See list of users in a user page, be able to delete users. From there click on a user and see purchase history.
 2. See active orders and be able to change status (active, processing, shipped, cancelled)
 3. Stretch goal -> create or edit products
 
