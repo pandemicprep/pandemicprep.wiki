@@ -245,3 +245,11 @@ _Stretch goal: user able to click on name and update user info (email, address, 
 **### Matthew: users (get all) (back to front)**
 **###     Search products (back to front) search directly in db**
 **### Lou: Users (patch) (back to front) (checkbox to make admin or remove admin)**
+
+
+Profile views
+Registration - email - pass1 - pass2
+Guest - all fields except for pass1 and pass2
+User checkout - all fields except for email, pass1, pass2
+Edit user - all fields with pass1, pass2 hidden, but able to reveal
+login - email - pass1
